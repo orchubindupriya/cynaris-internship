@@ -1,0 +1,204 @@
+﻿﻿# Week 1 – Data Inventory
+## Project: Pristyn Care Patient Funnel Analysis
+
+### 1. Healthcare Appointments Dataset
+- File: da_healthcare_appointments.csv
+- Records: 2,000
+- Columns: 15
+- Missing values: 0
+- Duplicate rows: 0
+- Booking date range: 01-Jan-2025 to 31-Dec-2025
+- Appointment date range: 03-Jan-2025 to 12-Jan-2026
+- No-show values: 0 = 1,676 records; 1 = 324 records
+- Observed no-show rate: 16.2% (assuming 1 indicates no-show)
+- Observed non-no-show rate: 83.8%
+
+### 2. Patient Satisfaction Dataset
+- File: sunrise_patient_satisfaction.csv
+- Records: 600
+- Columns: 13
+- Missing values: 163, all in feedback_comment
+- Duplicate rows: 0
+- Survey date range: 01-Jan-2023 to 30-Dec-2024
+- Would recommend: Yes 351, No 134, Maybe 115
+- Missing feedback comments: 27.17%
+
+### 3. Resource Utilisation Dataset
+- File: sunrise_resource_utilisation.csv
+- Records: 400
+- Columns: 14
+- Missing values: 0
+- Duplicate rows: 0
+- Date range: 03-Jan-2023 to 29-Dec-2024
+- Hospitals: 4
+- Departments: 9
+
+### 4. Initial Data Quality Observations
+- No duplicate rows were identified in the three datasets.
+- Appointment and resource datasets have no missing values.
+- Patient satisfaction has 163 missing feedback comments.
+- Date columns are currently stored as text and should be converted to date format before date-based analysis.
+- The meaning of the no_show values should be confirmed using the dataset documentation.
+
+### 5. Important Limitations
+- Appointment data covers 2025–2026, while satisfaction and resource data cover 2023–2024.
+- The datasets do not yet clearly identify all seven patient funnel stages: ad click, enquiry, consultation, diagnostics, booking, surgery and follow-up.
+- Additional data or documentation may be needed to calculate complete stage-to-stage conversion and revenue impact.
+
+### 6. Next Actions
+1. Confirm the data dictionary and no_show coding.
+2. Check whether patient IDs can connect the datasets.
+3. Identify available funnel-stage fields or request additional funnel data.
+4. Clean date fields and prepare analysis-ready datasets.
+### 7. Patient-Level Analysis
+- Total appointments: 2,000
+- Unique patients: 1,800
+- Patients with multiple appointments: 187
+- Maximum appointments by one patient: 3
+- Repeat appointment activity needs further investigation.
+- Patient IDs can be used to study repeat appointment patterns.
+### 8. Department-wise No-show Analysis
+
+- Emergency: 539 appointments, 97 no-shows, 18.00%.
+- Wellness Center: 531 appointments, 86 no-shows, 16.20%.
+- Specialist Clinic: 469 appointments, 73 no-shows, 15.57%.
+- OPD: 461 appointments, 68 no-shows, 14.75%.
+
+Key Finding:
+Emergency has the highest observed no-show rate (18.00%).
+OPD has the lowest observed no-show rate (14.75%).
+Further investigation is required to understand the reasons.
+### 9. Specialty-wise No-show Analysis
+
+- General Medicine: 22.50% (Highest)
+- Dermatology: 20.46%
+- Ophthalmology: 19.93%
+- ENT: 17.72%
+- Pediatrics: 16.89%
+- Orthopedics: 12.60%
+- Gynecology: 9.50%
+- Cardiology: 9.49% (Lowest)
+
+Key Finding:
+General Medicine has the highest observed no-show rate at 22.50%.
+Cardiology has the lowest observed no-show rate at 9.49%.
+Further investigation is needed to identify the reasons behind these differences.
+### 10. Insurance-wise No-show Analysis
+
+- Self-pay: 17.72% (Highest)
+- Government: 15.85%
+- Private: 15.73%
+- Corporate: 15.46% (Lowest)
+
+Key Finding:
+Self-pay patients have the highest observed no-show rate (17.72%).
+Corporate patients have the lowest observed no-show rate (15.46%).
+The difference is 2.26 percentage points.
+Further analysis is required before drawing conclusions.
+### 11. Age Group-wise No-show Analysis
+
+- Age 0-18: 19.16% (Highest)
+- Age 19-35: 18.21%
+- Age 65+: 15.89%
+- Age 36-50: 14.46%
+- Age 51-65: 13.22% (Lowest)
+
+Key Finding:
+Patients aged 0-18 have the highest observed no-show rate (19.16%).
+Patients aged 51-65 have the lowest observed no-show rate (13.22%).
+The difference is 5.94 percentage points.
+Further investigation is required to understand this pattern.
+### 12. Wait Time Analysis
+
+- Attended appointments: 1,676
+- Average wait time (attended): 35.14 minutes
+- No-show appointments: 324
+- Average wait time (no-show): 35.69 minutes
+- Difference in average wait time: 0.55 minutes
+
+Key Finding:
+The average wait time difference between attended and no-show appointments is small (0.55 minutes).
+Further statistical analysis is required before concluding whether waiting time affects no-show behaviour.
+### 13. Consultation Duration Analysis
+
+- Attended appointments: 1,676
+- Average consultation duration: 25.34 minutes
+- No-show appointments: 324
+- Average consultation duration for no-shows: 0 minutes
+
+Key Finding:
+All no-show appointments have a consultation duration of zero.
+This is consistent with patients not attending their scheduled appointments.
+Consultation duration should be analysed only for attended appointments.
+## 14. Patient Satisfaction Analysis
+
+**Dataset:** sunrise_patient_satisfaction.csv
+
+- Total survey responses: 600
+- Overall satisfaction ratings:
+  - Rating 1: 113
+  - Rating 2: 114
+  - Rating 3: 129
+  - Rating 4: 121
+  - Rating 5: 123
+- Would recommend the hospital:
+  - Yes: 351 (58.5%)
+  - No: 134 (22.3%)
+  - Maybe: 115 (19.2%)
+
+**Average Ratings (out of 5):**
+- Doctor rating: 2.92
+- Nurse rating: 2.96
+- Cleanliness rating: 3.04
+- Billing clarity rating: 2.93
+
+**Average waiting time:** 91.43 minutes.
+
+**Key Findings:**
+1. 58.5% of respondents said they would recommend the hospital.
+2. Average ratings across the four service areas were close to 3 out of 5.
+3. Average waiting time was 91.43 minutes.
+4. Waiting time and service ratings should be investigated for improvement opportunities.
+
+**Data Limitation:** Satisfaction data covers 2023–2024, while appointment data covers 2025–2026. Direct comparisons should not be made without confirming the datasets are intended to be connected.
+## 15. Resource Utilisation Analysis
+
+**Dataset:** sunrise_resource_utilisation.csv
+
+- Dataset size: 400 rows × 14 columns.
+- Bed occupancy rate: 90.02%.
+- ICU occupancy rate: 87.26%.
+- Surgery completion rate: 92.58%.
+- Average doctor attendance: 84.95%.
+- Average nurse attendance: 87.42%.
+- Average patient waiting time: 78.66 minutes.
+- Total readmissions: 1,592.
+
+**Key Findings:**
+1. Overall bed occupancy was 90.02%, indicating high bed utilisation.
+2. ICU occupancy was 87.26%.
+3. Surgery completion rate was 92.58%.
+4. Doctor attendance was 84.95%, lower than nurse attendance at 87.42%.
+5. Average patient waiting time was 78.66 minutes.
+
+**Potential Improvement Areas:**
+- Review bed and ICU capacity planning.
+- Investigate reasons for incomplete scheduled surgeries.
+- Review staffing and attendance patterns.
+- Investigate factors contributing to patient waiting time.
+
+**Data Limitation:** This dataset covers 2023–2024, while the appointment dataset covers 2025–2026. Direct comparisons require confirmation that the datasets are intended to be connected.
+### 6. Completed Week 1 Activities
+1. Inspected all three datasets.
+2. Checked missing values and duplicate records.
+3. Analysed patient-level appointment patterns.
+4. Completed department, specialty, insurance and age-wise no-show analysis.
+5. Analysed wait time and consultation duration.
+6. Completed patient satisfaction analysis.
+7. Completed resource utilisation analysis.
+
+### Pending Activities
+1. Confirm no_show coding with the data dictionary.
+2. Request missing funnel-stage data.
+3. Confirm whether datasets can be connected.
+4. Prepare complete funnel conversion and revenue analysis when required data is available.
