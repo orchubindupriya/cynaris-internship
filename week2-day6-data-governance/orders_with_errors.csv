@@ -1,0 +1,11 @@
+order_id,customer_name,product,category,amount,city,discount_percent
+,Rahul,Laptop,Electronics,55000,Bengaluru,5.0
+2.0,Priya,Mobile,Electronics,-500,Chennai,10.0
+3.0,Arun,Chair,Furniture,5000,Hyderabad,150.0
+4.0,Sneha,Table,Furniture,8000,Bengaluru,5.0
+5.0,Kiran,Headphones,Electronics,2000,Chennai,7.5
+6.0,Anu,Laptop,Electronics,59500,Hyderabad,15.0
+7.0,Ravi,Mouse,Accessories,800,Bengaluru,0.0
+8.0,Divya,Keyboard,Accessories,1500,Chennai,5.0
+9.0,Manoj,Sofa,Furniture,30000,Hyderabad,7.5
+10.0,Pooja,Mobile,Electronics,20000,Bengaluru,10.0

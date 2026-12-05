@@ -1,0 +1,71 @@
+
+contract:
+  name: orders_data_contract
+  version: "1.0"
+  description: "Data quality contract for the orders dataset"
+
+  dataset:
+    file_name: cleaned_dataset.csv
+    expected_rows: 10
+    expected_columns: 7
+
+  columns:
+    order_id:
+      data_type: integer
+      required: true
+      unique: true
+
+    customer_name:
+      data_type: string
+      required: true
+      classification: PII
+      protection: masking_or_tokenization
+
+    product:
+      data_type: string
+      required: true
+
+    category:
+      data_type: string
+      required: true
+      allowed_values:
+        - Electronics
+        - Furniture
+        - Accessories
+
+    amount:
+      data_type: integer
+      required: true
+      minimum: 0.01
+
+    city:
+      data_type: string
+      required: true
+      allowed_values:
+        - Bengaluru
+        - Chennai
+        - Hyderabad
+
+    discount_percent:
+      data_type: float
+      required: true
+      minimum: 0
+      maximum: 100
+
+  quality_rules:
+    - "order_id must not be null"
+    - "order_id must be unique"
+    - "customer_name must not be null"
+    - "product must not be null"
+    - "category must not be null"
+    - "amount must be greater than zero"
+    - "discount_percent must be between 0 and 100"
+    - "city must not be null"
+
+  privacy:
+    pii_fields:
+      - customer_name
+    recommended_controls:
+      - "Mask customer names in reports"
+      - "Use tokenized customer identifiers for analysis"
+      - "Restrict access to identifiable customer data"
