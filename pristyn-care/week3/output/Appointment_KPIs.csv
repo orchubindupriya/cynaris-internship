@@ -1,0 +1,9 @@
+Metric,Value
+Total Appointments,2000.0
+Unique Patients,1800.0
+No-show Appointments,324.0
+Attended Appointments,1676.0
+No-show Rate (%),16.2
+Attendance Rate (%),83.8
+Average Waiting Time (mins),35.232
+Average Consultation Time (mins),21.2325

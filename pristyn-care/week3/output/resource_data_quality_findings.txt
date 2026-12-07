@@ -1,0 +1,39 @@
+
+PRISTYN CARE PROJECT - RESOURCE DATA QUALITY FINDINGS
+
+Dataset: sunrise_resource_utilisation.csv
+Total records: 400
+
+1. BED CAPACITY
+Valid records: 225
+Invalid records: 175
+Valid-only weighted occupancy: 54.22%
+
+2. ICU CAPACITY
+Valid records: 225
+Invalid records: 175
+Valid-only weighted occupancy: 51.12%
+
+3. SURGERY COUNTS
+Valid records: 218
+Invalid records: 182
+Valid-only completion rate: 47.83%
+
+4. OVERALL VALIDATION
+Records passing all three checks: 64
+Records with one or more issues: 336
+Overall records passing all checks: 16%
+
+5. RECOMMENDATIONS
+- Preserve the original source dataset.
+- Do not silently correct invalid values.
+- Request clarification from the data owner.
+- Use valid-only calculations as provisional metrics.
+- Clearly disclose data-quality limitations.
+- Recalculate metrics after receiving corrected data.
+
+CONCLUSION
+The resource dataset has significant validation issues.
+Only 16% of records pass all three validation checks.
+Resource KPIs should not be treated as fully reliable
+until the data inconsistencies are resolved.

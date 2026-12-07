@@ -1,0 +1,9 @@
+Area,Observed Limitation,Recommended Action
+Resource dataset identity,The supplied resource file is named sunrise_resource_utilisation.csv.,Confirm whether it is intended to represent Pristyn Care before attributing results to the client.
+Bed capacity,175 of 400 records fail the bed-capacity validation.,Do not use raw bed occupancy. Request corrected source records.
+ICU capacity,175 of 400 records fail the ICU-capacity validation.,Do not use raw ICU occupancy. Request corrected source records.
+Surgery counts,182 of 400 records fail the completed-versus-scheduled validation.,Do not use raw surgery completion. Request corrected source records.
+Overall resource quality,64 of 400 records pass all three checks; 336 have one or more issues.,"Treat valid-only resource metrics as provisional, not confirmed operational KPIs."
+Patient funnel,"The supplied datasets do not provide complete ad click, enquiry, consultation, diagnostics, booking, surgery and follow-up stage counts.",Request stage-level funnel data before calculating funnel conversion or drop-off.
+Revenue impact,The supplied datasets do not provide the required revenue or contribution-margin values for the funnel model.,Request revenue per completed surgery or an approved financial assumption before estimating revenue impact.
+Statistical significance,"The supplied appointment data measures appointment attendance, not the full patient acquisition-to-surgery funnel.",Do not describe appointment no-show differences as funnel leakage significance.
