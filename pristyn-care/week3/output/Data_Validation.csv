@@ -1,0 +1,12 @@
+Check,Failed Records,Status,Details
+Appointment no_show is 0 or 1,0,PASS,Expected binary values 0 or 1
+doctor_rating is between 1 and 5,0,PASS,Expected rating range: 1 to 5
+nurse_rating is between 1 and 5,0,PASS,Expected rating range: 1 to 5
+cleanliness_rating is between 1 and 5,0,PASS,Expected rating range: 1 to 5
+billing_clarity_rating is between 1 and 5,0,PASS,Expected rating range: 1 to 5
+overall_satisfaction is between 1 and 5,0,PASS,Expected rating range: 1 to 5
+Occupied beds do not exceed total beds and totals are positive,175,REVIEW,Requires total_beds > 0 and 0 <= occupied_beds <= total_beds
+Occupied ICU beds do not exceed total ICU beds and totals are positive,175,REVIEW,Requires icu_beds_total > 0 and 0 <= icu_beds_occupied <= icu_beds_total
+Completed surgeries do not exceed scheduled surgeries,182,REVIEW,Requires 0 <= surgeries_completed <= surgeries_scheduled
+Doctor attendance percentages are between 0 and 100,0,PASS,Expected percentages between 0 and 100
+Nurse attendance percentages are between 0 and 100,0,PASS,Expected percentages between 0 and 100

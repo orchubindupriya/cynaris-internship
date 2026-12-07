@@ -1,0 +1,14 @@
+Metric,Value,Data Quality Note
+Total Resource Records,400.0,Source record count
+Bed Occupancy - Valid Records Only (%),54.21914008321775,PROVISIONAL - 225 valid records; confirm source data
+ICU Occupancy - Valid Records Only (%),51.12371350556606,PROVISIONAL - 225 valid records; confirm source data
+Surgery Completion - Valid Records Only (%),47.834017327861375,PROVISIONAL - 218 valid records; confirm source data
+Bed Occupancy - Raw Unvalidated (%),90.01664537606938,DO NOT USE - includes invalid capacity records
+ICU Occupancy - Raw Unvalidated (%),87.26067746686303,DO NOT USE - includes invalid capacity records
+Surgery Completion - Raw Unvalidated (%),92.57891202149094,DO NOT USE - includes invalid surgery counts
+Doctor Attendance (%),84.95325000000001,Check passed: values between 0 and 100
+Nurse Attendance (%),87.42,Check passed: values between 0 and 100
+Average Patient Waiting Time (mins),78.66,Descriptive average; confirm source definitions
+Average Readmission Count,3.98,Descriptive average; confirm source definitions
+Records Passing All Three Resource Checks,64.0,"Only records passing bed, ICU and surgery checks"
+Records With One or More Resource Issues,336.0,Requires source-owner review

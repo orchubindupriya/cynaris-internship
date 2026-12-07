@@ -1,0 +1,14 @@
+Metric,Value
+Average doctor_rating,2.92
+Positive doctor_rating ratings (4 or 5) %,38.67
+Average nurse_rating,2.96
+Positive nurse_rating ratings (4 or 5) %,38.5
+Average cleanliness_rating,3.04
+Positive cleanliness_rating ratings (4 or 5) %,39.67
+Average billing_clarity_rating,2.93
+Positive billing_clarity_rating ratings (4 or 5) %,37.83
+Average overall_satisfaction,3.04
+Positive overall_satisfaction ratings (4 or 5) %,40.67
+Total Survey Responses,600.0
+Missing Feedback Comments,163.0
+Feedback Comment Completion %,72.83

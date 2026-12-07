@@ -1,0 +1,5 @@
+insurance_type,appointments,no_shows,no_show_rate_pct
+Self-pay,508,90,17.72
+Government,511,81,15.85
+Private,483,76,15.73
+Corporate,498,77,15.46
