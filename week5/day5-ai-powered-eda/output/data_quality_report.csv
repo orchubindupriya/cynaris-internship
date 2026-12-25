@@ -1,0 +1,8 @@
+,Data_Type,Missing_Values,Unique_Values,Missing_Percentage
+Order_ID,int64,0,15,0.0
+Product,object,0,6,0.0
+Category,object,0,2,0.0
+City,object,0,5,0.0
+Quantity,int64,0,10,0.0
+Unit_Price,int64,0,6,0.0
+Total_Sales,int64,0,14,0.0
