@@ -1,0 +1,29 @@
+
+AI-POWERED EDA REPORT
+Indian Retail Sales Dataset
+Generated: 2026-12-25 20:11:30
+
+DATASET OVERVIEW
+Rows: 15
+Columns: 7
+Duplicate Rows: 0
+
+BUSINESS KPIs
+Total Revenue: Rs. 708,200.00
+Total Orders: 15
+Total Quantity Sold: 70
+Average Order Value: Rs. 47,213.33
+
+KEY BUSINESS INSIGHTS
+1. Top-selling product by revenue: Tablet
+2. Highest revenue category: Electronics
+3. Highest revenue city: Bengaluru
+
+DATA QUALITY
+Total Missing Values: 0
+Duplicate Rows: 0
+
+LIMITATION
+This is a small simulated dataset containing only 15 records.
+Findings are descriptive and should not be generalized to
+the entire Indian retail market.
