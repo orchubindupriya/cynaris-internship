@@ -1,0 +1,19 @@
+Transition,Segment,Chi_square,Degrees_of_freedom,P_value,Cramers_V,Minimum_expected_count,Expected_count_check,Holm_adjusted_p,Significant_at_0_05
+Ad click to Enquiry,channel,7.3053,4,0.12060770841378646,0.0135,2461.19,True,1.0,False
+Ad click to Enquiry,city,1.1571,4,0.8851055671372324,0.0054,2482.74,True,1.0,False
+Ad click to Enquiry,procedure,1.8176,4,0.7692553611229147,0.0067,2510.01,True,1.0,False
+Enquiry to Consultation,channel,309.4099,4,1.0111137719810454e-65,0.1562,1199.35,True,1.8200047895658818e-64,True
+Enquiry to Consultation,city,9.4567,4,0.05064559122926129,0.0273,1206.17,True,0.725923689652871,False
+Enquiry to Consultation,procedure,5.7945,4,0.21503297107710143,0.0214,1217.39,True,1.0,False
+Consultation to Diagnostics,channel,1.1053,4,0.8934326637371917,0.013,331.15,True,1.0,False
+Consultation to Diagnostics,city,3.4527,4,0.4851092163383496,0.0231,478.15,True,1.0,False
+Consultation to Diagnostics,procedure,1.7103,4,0.7888522181453166,0.0162,469.82,True,1.0,False
+Diagnostics to Booking,channel,1.6649,4,0.797077844979986,0.0203,248.29,True,1.0,False
+Diagnostics to Booking,city,48.7153,4,6.694367622315047e-10,0.1099,345.43,True,1.1380424957935581e-08,True
+Diagnostics to Booking,procedure,5.1138,4,0.2758146396368101,0.0356,345.88,True,1.0,False
+Booking to Surgery,channel,0.7297,4,0.9476195602262976,0.02,39.72,True,1.0,False
+Booking to Surgery,city,6.1039,4,0.19151914721517213,0.0577,48.8,True,1.0,False
+Booking to Surgery,procedure,10.7697,4,0.029278049645525602,0.0767,57.07,True,0.46844879432840963,False
+Surgery to Follow-up,channel,3.3742,4,0.4972639629206522,0.0469,45.1,True,1.0,False
+Surgery to Follow-up,city,9.5667,4,0.04839491264352473,0.0789,54.87,True,0.725923689652871,False
+Surgery to Follow-up,procedure,2.8108,4,0.5899694814226357,0.0428,61.76,True,1.0,False
