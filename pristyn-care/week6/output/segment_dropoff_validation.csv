@@ -1,0 +1,91 @@
+Transition,Segment,Group,Eligible_leads,Completed,Dropped,Dropoff_pct
+Ad click to Enquiry,channel,Google Search,8067,2587,5480,67.93
+Ad click to Enquiry,channel,Meta Ads,7764,2469,5295,68.2
+Ad click to Enquiry,channel,Organic,7978,2460,5518,69.17
+Ad click to Enquiry,channel,Referral,8146,2541,5605,68.81
+Ad click to Enquiry,channel,YouTube,8045,2623,5422,67.4
+Ad click to Enquiry,city,Bengaluru,7857,2502,5355,68.16
+Ad click to Enquiry,city,Delhi,8097,2554,5543,68.46
+Ad click to Enquiry,city,Hyderabad,8043,2583,5460,67.89
+Ad click to Enquiry,city,Mumbai,7832,2474,5358,68.41
+Ad click to Enquiry,city,Pune,8171,2567,5604,68.58
+Ad click to Enquiry,procedure,Hernia,8016,2589,5427,67.7
+Ad click to Enquiry,procedure,Kidney Stone,7918,2497,5421,68.46
+Ad click to Enquiry,procedure,Knee,8092,2548,5544,68.51
+Ad click to Enquiry,procedure,LASIK,7940,2519,5421,68.27
+Ad click to Enquiry,procedure,Piles,8034,2527,5507,68.55
+Enquiry to Consultation,channel,Google Search,2587,1446,1141,44.11
+Enquiry to Consultation,channel,Meta Ads,2469,874,1595,64.6
+Enquiry to Consultation,channel,Organic,2460,1357,1103,44.84
+Enquiry to Consultation,channel,Referral,2541,1382,1159,45.61
+Enquiry to Consultation,channel,YouTube,2623,1439,1184,45.14
+Enquiry to Consultation,city,Bengaluru,2502,1299,1203,48.08
+Enquiry to Consultation,city,Delhi,2554,1360,1194,46.75
+Enquiry to Consultation,city,Hyderabad,2583,1307,1276,49.4
+Enquiry to Consultation,city,Mumbai,2474,1270,1204,48.67
+Enquiry to Consultation,city,Pune,2567,1262,1305,50.84
+Enquiry to Consultation,procedure,Hernia,2589,1323,1266,48.9
+Enquiry to Consultation,procedure,Kidney Stone,2497,1292,1205,48.26
+Enquiry to Consultation,procedure,Knee,2548,1328,1220,47.88
+Enquiry to Consultation,procedure,LASIK,2519,1240,1279,50.77
+Enquiry to Consultation,procedure,Piles,2527,1315,1212,47.96
+Consultation to Diagnostics,channel,Google Search,1446,912,534,36.93
+Consultation to Diagnostics,channel,Meta Ads,874,547,327,37.41
+Consultation to Diagnostics,channel,Organic,1357,837,520,38.32
+Consultation to Diagnostics,channel,Referral,1382,857,525,37.99
+Consultation to Diagnostics,channel,YouTube,1439,883,556,38.64
+Consultation to Diagnostics,city,Bengaluru,1299,818,481,37.03
+Consultation to Diagnostics,city,Delhi,1360,846,514,37.79
+Consultation to Diagnostics,city,Hyderabad,1307,830,477,36.5
+Consultation to Diagnostics,city,Mumbai,1270,781,489,38.5
+Consultation to Diagnostics,city,Pune,1262,761,501,39.7
+Consultation to Diagnostics,procedure,Hernia,1323,816,507,38.32
+Consultation to Diagnostics,procedure,Kidney Stone,1292,815,477,36.92
+Consultation to Diagnostics,procedure,Knee,1328,814,514,38.7
+Consultation to Diagnostics,procedure,LASIK,1240,762,478,38.55
+Consultation to Diagnostics,procedure,Piles,1315,829,486,36.96
+Diagnostics to Booking,channel,Google Search,912,419,493,54.06
+Diagnostics to Booking,channel,Meta Ads,547,245,302,55.21
+Diagnostics to Booking,channel,Organic,837,377,460,54.96
+Diagnostics to Booking,channel,Referral,857,402,455,53.09
+Diagnostics to Booking,channel,YouTube,883,389,494,55.95
+Diagnostics to Booking,city,Bengaluru,818,372,446,54.52
+Diagnostics to Booking,city,Delhi,846,301,545,64.42
+Diagnostics to Booking,city,Hyderabad,830,416,414,49.88
+Diagnostics to Booking,city,Mumbai,781,358,423,54.16
+Diagnostics to Booking,city,Pune,761,385,376,49.41
+Diagnostics to Booking,procedure,Hernia,816,358,458,56.13
+Diagnostics to Booking,procedure,Kidney Stone,815,353,462,56.69
+Diagnostics to Booking,procedure,Knee,814,369,445,54.67
+Diagnostics to Booking,procedure,LASIK,762,352,410,53.81
+Diagnostics to Booking,procedure,Piles,829,400,429,51.75
+Booking to Surgery,channel,Google Search,419,352,67,15.99
+Booking to Surgery,channel,Meta Ads,245,203,42,17.14
+Booking to Surgery,channel,Organic,377,312,65,17.24
+Booking to Surgery,channel,Referral,402,339,63,15.67
+Booking to Surgery,channel,YouTube,389,329,60,15.42
+Booking to Surgery,city,Bengaluru,372,318,54,14.52
+Booking to Surgery,city,Delhi,301,247,54,17.94
+Booking to Surgery,city,Hyderabad,416,361,55,13.22
+Booking to Surgery,city,Mumbai,358,295,63,17.6
+Booking to Surgery,city,Pune,385,314,71,18.44
+Booking to Surgery,procedure,Hernia,358,301,57,15.92
+Booking to Surgery,procedure,Kidney Stone,353,278,75,21.25
+Booking to Surgery,procedure,Knee,369,307,62,16.8
+Booking to Surgery,procedure,LASIK,352,300,52,14.77
+Booking to Surgery,procedure,Piles,400,349,51,12.75
+Surgery to Follow-up,channel,Google Search,352,284,68,19.32
+Surgery to Follow-up,channel,Meta Ads,203,154,49,24.14
+Surgery to Follow-up,channel,Organic,312,241,71,22.76
+Surgery to Follow-up,channel,Referral,339,256,83,24.48
+Surgery to Follow-up,channel,YouTube,329,259,70,21.28
+Surgery to Follow-up,city,Bengaluru,318,248,70,22.01
+Surgery to Follow-up,city,Delhi,247,188,59,23.89
+Surgery to Follow-up,city,Hyderabad,361,295,66,18.28
+Surgery to Follow-up,city,Mumbai,295,213,82,27.8
+Surgery to Follow-up,city,Pune,314,250,64,20.38
+Surgery to Follow-up,procedure,Hernia,301,233,68,22.59
+Surgery to Follow-up,procedure,Kidney Stone,278,223,55,19.78
+Surgery to Follow-up,procedure,Knee,307,230,77,25.08
+Surgery to Follow-up,procedure,LASIK,300,232,68,22.67
+Surgery to Follow-up,procedure,Piles,349,276,73,20.92

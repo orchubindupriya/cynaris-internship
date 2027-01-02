@@ -1,0 +1,7 @@
+Transition,Eligible_leads,Completed,Dropped,Conversion_pct,Dropoff_pct,Dropoff_CI_95_Lower,Dropoff_CI_95_Upper
+Ad click to Enquiry,40000,12680,27320,31.7,68.3,67.84,68.75
+Enquiry to Consultation,12680,6498,6182,51.25,48.75,47.88,49.62
+Consultation to Diagnostics,6498,4036,2462,62.11,37.89,36.72,39.07
+Diagnostics to Booking,4036,1832,2204,45.39,54.61,53.07,56.14
+Booking to Surgery,1832,1535,297,83.79,16.21,14.6,17.97
+Surgery to Follow-up,1535,1194,341,77.79,22.21,20.21,24.36

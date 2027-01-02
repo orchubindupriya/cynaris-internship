@@ -1,0 +1,29 @@
+PRISTYN CARE - WEEK 6 DEEP-DIVE VALIDATION
+=======================================================
+
+Total records: 40000
+Missing funnel values: 0
+Binary funnel validation: True
+Sequential stage violations: 0
+
+FUNNEL SEQUENCE
+Ad click -> Enquiry -> Consultation -> Diagnostics -> Booking -> Surgery -> Follow-up
+
+METHODOLOGY
+Each transition uses only leads eligible at the immediately preceding stage.
+Drop-off rate = dropped leads / eligible leads.
+Conversion rate = completed leads / eligible leads.
+95% Wilson confidence intervals are calculated for overall transition drop-off rates.
+Chi-square tests assess associations between segment categories and stage completion.
+Holm correction is applied across all available transition-segment tests.
+
+ASSUMPTIONS AND LIMITATIONS
+1. Each row represents one lead.
+2. Funnel stage indicators are binary.
+3. The supplied funnel sequence represents the intended progression.
+4. Chi-square tests assume independent observations.
+5. Expected cell counts are checked and reported.
+6. Statistical association does not prove causation.
+7. Omnibus chi-square tests do not identify which specific groups differ; post-hoc comparisons are needed for that conclusion.
+8. The data is synthetic, as stated in its data dictionary.
+9. Missing response_time_hours values are not used in these funnel calculations.
