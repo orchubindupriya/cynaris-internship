@@ -1,0 +1,23 @@
+
+[
+  {
+    "question": "How many customers are registered?",
+    "sql": "SELECT COUNT(*) AS total_customers FROM customers;"
+  },
+  {
+    "question": "Show the number of leads by status.",
+    "sql": "SELECT lead_status, COUNT(*) AS total_leads FROM leads GROUP BY lead_status ORDER BY total_leads DESC;"
+  },
+  {
+    "question": "Show the top 5 customers by deal amount.",
+    "sql": "SELECT c.customer_name, SUM(d.deal_amount) AS total_deal_amount FROM customers c JOIN deals d ON c.customer_id = d.customer_id GROUP BY c.customer_id, c.customer_name ORDER BY total_deal_amount DESC LIMIT 5;"
+  },
+  {
+    "question": "What is the total revenue from closed won deals?",
+    "sql": "SELECT SUM(deal_amount) AS total_revenue FROM deals WHERE deal_stage = 'Closed Won';"
+  },
+  {
+    "question": "Show the number of deals and total deal amount by stage.",
+    "sql": "SELECT deal_stage, COUNT(*) AS total_deals, SUM(deal_amount) AS total_amount FROM deals GROUP BY deal_stage ORDER BY total_amount DESC;"
+  }
+]
