@@ -1,0 +1,23 @@
+W6D5 - CRM Natural Language SQL Testing Evidence
+Date: 02-01-2027
+API: POST /cia/sql-analyst
+Database: crm_database.db
+Model: qwen2.5:3b
+
+Test 1: Customer count - PASSED
+Test 2: Leads by status - PASSED
+Test 3: Top 5 customers by deal amount - PASSED
+Test 4: Closed Won revenue - PASSED
+Test 5: Deals by stage - PASSED
+Test 6: Customers by city - PASSED
+Test 7: Leads by source - PASSED
+Test 8: Lead value metrics by status - PASSED
+Test 9: Customer deal summary - PASSED
+Test 10: Deal performance by industry - PASSED
+
+Total tests: 10
+Passed: 10
+Failed: 0
+
+All 10 queries were executed successfully through
+the FastAPI endpoint and returned dataframe results.
